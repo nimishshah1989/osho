@@ -66,7 +66,7 @@ export default function HelpPage() {
             <Table rows={[
               ['love meditation',    'Both words must appear (anywhere in the discourse)'],
               ['"love is god"',      'Exact phrase — words in this exact order'],
-              ['"your name" Arjuna', 'The exact phrase in quotes and the word Arjuna must both appear, in the same paragraph'],
+              ['"your name" Arjuna', 'The exact phrase in quotes and the word Arjuna must both appear in the discourse'],
               ['meditat*',           'Prefix / wildcard — matches meditation, meditating, meditativeness …'],
               ['title:vigyan',       'Search only in discourse titles'],
               ['love OR compassion', 'Either word (at least one must appear)'],
@@ -86,9 +86,6 @@ export default function HelpPage() {
               ['Distance 30',  'Words within ~30 tokens (a sentence or two) — default'],
               ['Distance 100', 'Words within a passage (several sentences or paragraphs)'],
             ]} />
-            <p className="text-[12px] text-stone-400 dark:text-ivory/40 mt-4">
-              Words can appear in the same paragraph or in immediately adjacent paragraphs.
-            </p>
           </Section>
 
           {/* ── Spelling (stemming) ── */}
